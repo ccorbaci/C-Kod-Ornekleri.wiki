@@ -26,6 +26,8 @@ seklinde Ram bellekte tutulurlar.
 
 ![image](https://user-images.githubusercontent.com/53232888/206048582-14c7dfe0-28b4-42e7-a0cf-1cc8d4a79589.png)
 
+![image](https://user-images.githubusercontent.com/53232888/206049005-8cff07e9-da35-4b8d-b312-b2aaa438b19c.png)
+
 
 
 
