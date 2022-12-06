@@ -22,7 +22,10 @@ Index=Eleman Sırası
 
 seklinde Ram bellekte tutulurlar.
 
-Örnek Kod Çalışması İçin;
+Örnek;
+
+![image](https://user-images.githubusercontent.com/53232888/206048582-14c7dfe0-28b4-42e7-a0cf-1cc8d4a79589.png)
+
 
 
 
