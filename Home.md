@@ -1,1 +1,3 @@
-Welcome to the C-Kod-Ornekleri wiki!
+Çalışma Esnasında Aldığım Hızlı Notlar Buradadır.
+
+Teşekkkürler.
