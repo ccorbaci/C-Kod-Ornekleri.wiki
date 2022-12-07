@@ -28,7 +28,7 @@ seklinde Ram bellekte tutulurlar.
 
 ![image](https://user-images.githubusercontent.com/53232888/206049005-8cff07e9-da35-4b8d-b312-b2aaa438b19c.png)
 
-
+[Dizi Kavramı Kullanılarak Faktoriyel Hesaplatma Örneği](https://github.com/ccorbaci/C-Kod-Ornekleri/blob/main/faktoryelDiziKullanimi.c)
 
 
 
