@@ -1,4 +1,4 @@
-## Dizi;
+## Dizi(Array);
 
 Birbiriyle ilişkili olan ve aynı yapıda bulunan verilerin bulunduğu kümedir.
 
