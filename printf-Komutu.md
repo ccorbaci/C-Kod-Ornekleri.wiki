@@ -1,0 +1,1 @@
+printf komutu ilgili çıktıyı veren komuttur.
