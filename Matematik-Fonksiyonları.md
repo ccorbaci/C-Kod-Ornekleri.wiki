@@ -37,3 +37,13 @@ Sayının logarştmasını alan Matemetik Fonksiyonudur.
 Örnek Kod Çalışması için;
 
 [log Fonksiyonu Kullanımı Örnek Kod Çalışması](https://github.com/ccorbaci/C-Kod-Ornekleri/blob/main/050_sayiLogAlma.c)
+
+# sin-cos Fonksiyonu
+
+Sinus ve Cosinus hesaplamaya yarayan matematik fonksiyonudur.double ile kullanılır.
+
+Örnek Kod Çalışması İçin;
+
+[sin-cos Fonksiyonu Kullanımı Örnek Kod Çalışması](https://github.com/ccorbaci/C-Kod-Ornekleri/blob/main/051_sinCosHesaplama.c)
+
+
