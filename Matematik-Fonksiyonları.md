@@ -29,3 +29,11 @@ Sayının mutlak değerini aldıran fonksiyondur.double ile kullanılır.
 Örnek Kod Çalışması İçin;
 
 [fabs Fonksiyonu Kullanımı Örnek Kod Çalışması](https://github.com/ccorbaci/C-Kod-Ornekleri/blob/main/049_mutlakDegerAlma.c)
+
+# log Fonksiyonu
+
+Sayının logarştmasını alan Matemetik Fonksiyonudur.
+
+Örnek Kod Çalışması için;
+
+[log Fonksiyonu Kullanımı Örnek Kod Çalışması](https://github.com/ccorbaci/C-Kod-Ornekleri/blob/main/050_sayiLogAlma.c)
