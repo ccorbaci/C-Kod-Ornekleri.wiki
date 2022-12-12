@@ -21,3 +21,11 @@ Sayinin alta veya üste yuvarlanması için kullanılır.
 Örnek Kod Çalışması İçin;
 
 [ceil-floor Fonksiyonu Kullanımı Örnek Kod Çalışması](https://github.com/ccorbaci/C-Kod-Ornekleri/blob/main/048_sayiYuvarlama.c)
+
+# fabs Fonksiyonu
+
+Sayının mutlak değerini aldıran fonksiyondur.double ile kullanılır.
+
+Örnek Kod Çalışması İçin;
+
+[fabs Fonksiyonu Kullanımı Örnek Kod Çalışması](https://github.com/ccorbaci/C-Kod-Ornekleri/blob/main/049_mutlakDegerAlma.c)
