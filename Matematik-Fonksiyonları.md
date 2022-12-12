@@ -13,3 +13,11 @@ Sayinin üssünü alan matematik fonksiyonudur.
 Örnek Kod çalışması için;
 
 [Sayi üssünü Alma Fonksiyonu Örnek Kod Çalışması](https://github.com/ccorbaci/C-Kod-Ornekleri/blob/main/047_sayiUssunuAlma.c)
+
+# ceil-floor Fonksiyonu
+
+Sayinin alta veya üste yuvarlanması için kullanılır.
+
+Örnek Kod Çalışması İçin;
+
+[ceil-floor Fonksiyonu Kullanımı Örnek Kod Çalışması](https://github.com/ccorbaci/C-Kod-Ornekleri/blob/main/048_sayiYuvarlama.c)
