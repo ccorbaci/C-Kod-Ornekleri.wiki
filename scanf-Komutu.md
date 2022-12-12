@@ -1,0 +1,1 @@
+Kullanıcıdan veri girişi almamıza yarayan komuttur.
