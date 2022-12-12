@@ -1,4 +1,4 @@
-Strlen() fonksiyonu str parametresindeki karakter dizisinin uzunluğunu geri döndürür.
+Strlen() fonksiyonu str parametresindeki karakter dizisinin uzunluğunu geri döndürür.scanf ile birlikte kelime için alınabilir,cümle yığınları için puts ile beraber kullanılmalıdır.
 
 Örnek Kod Çalışması;
 
