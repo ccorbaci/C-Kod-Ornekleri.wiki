@@ -1,3 +1,5 @@
+# sqrt
+
 square root anlamında karekök alan matematik fonksiyonudur.
 
 Örnek Kod çalışması için;
