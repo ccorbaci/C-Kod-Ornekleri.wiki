@@ -10,6 +10,6 @@ Ondalıklı sayıları tanımlayacağımız değişkendir. %f ile kullanılır.
 
 Çift öncelikli ondalılı sayı.
 
-#char
+# char
 
 Karakter. %s ile kullanılır.
