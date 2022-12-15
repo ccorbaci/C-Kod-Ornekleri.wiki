@@ -2,6 +2,34 @@ Operatörler, bütün programlama dillerinde bulunan ve programlarda kullanılan
 
 # Atama Operatörü
 
+= 
+
+<değişken>=<deger>;
+
+
 # Aritmetik Operatörler
 
++,-,*,/,%(mod alma)
+
+<değişken>=<değişken yada deger>+<değişken yada deger>;
+
+
 # Aritmatik Artırma/Eksiltme Operatörleri
+
+
+
+# Aritmetik Atama Oepratörleri
+
+# İlişkisel Operatörler
+
+# Mantıksal Operatörler
+
+# Bit-Tabanlı Operatörler
+
+# ?: Operatörü
+
+#İşaretçi Operatörü
+
+# Tip Dönüşüm Operatörleri
+
+# sizeof Operatörü
