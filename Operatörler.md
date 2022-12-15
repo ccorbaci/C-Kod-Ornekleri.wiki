@@ -1,20 +1,20 @@
 Operatörler, bütün programlama dillerinde bulunan ve programlarda kullanılan değişkenlerin değerleri üzerinde çeşitli işlemler yapabilmek için kullanılan dil elemanlarıdır.C programlama dilindeki operatörleri yaptıkları işlere göre sınıflandırabiliriz
 
-# Atama Operatörü
+## Atama Operatörü
 
 = 
 
 <değişken>=<deger>;
 
 
-# Aritmetik Operatörler
+## Aritmetik Operatörler
 
 +,-,*,/,%(mod alma)
 
 <değişken>=<değişken yada deger>+<değişken yada deger>;
 
 
-# Aritmatik Artırma/Eksiltme Operatörleri
+## Aritmatik Artırma/Eksiltme Operatörleri
 
 
 
