@@ -16,9 +16,12 @@ Operatörler, bütün programlama dillerinde bulunan ve programlarda kullanılan
 
 ## Aritmatik Artırma/Eksiltme Operatörleri
 
+Bu operatörler bir değişkenin sağında veya solunda olabilir.Uygulandığı değişkenin değerini bir artırır ya da bir azaltır.
 
+++ ve -- 
 
-# Aritmetik Atama Oepratörleri
+## Aritmetik Atama Oepratörleri
+
 
 # İlişkisel Operatörler
 
